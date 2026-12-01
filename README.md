@@ -7,21 +7,11 @@
 <!-- ==================== HERO BANNER ==================== -->
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="[DARK_BANNER_URL]"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="[LIGHT_BANNER_URL]"
-    />
-    <img
-      src="[LIGHT_BANNER_URL]"
-      width="100%"
-      alt="R RAHUL GitHub Banner"
-    />
-  </picture>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=200&section=header&text=R%20RAHUL&fontSize=50&fontColor=ffffff&animation=fadeIn"
+    width="100%"
+    alt="R RAHUL GitHub Banner"
+  />
 </p>
 
 <!-- ==================== INTRODUCTION ==================== -->
@@ -124,7 +114,7 @@
 
     <td width="35%" align="center" valign="middle">
       <img
-        src="[YOUR_ABOUT_ME_IMAGE_URL]"
+        src="https://github.com/RRAHUL2006.png"
         width="100%"
         alt="Developer Illustration"
       />
@@ -400,39 +390,15 @@ IMPORTANT:
 <h2 align="center">💌 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
+  <a href="https://www.linkedin.com/in/r-rahul-5464a0328/">
     <img
       src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn"
     />
   </a>
-  <a href="https://x.com/[YOUR_X_USERNAME]">
-    <img
-      src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white"
-      alt="X"
-    />
-  </a>
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-    <img
-      src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram"
-    />
-  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-    <img
-      src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white"
-      alt="TikTok"
-    />
-  </a>
-  <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-    <img
-      src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white"
-      alt="YouTube"
-    />
-  </a>
   <a href="mailto:rrahul.aiml2024@citchennai.net">
     <img
       src="https://img.shields.io/badge/Email-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white"
