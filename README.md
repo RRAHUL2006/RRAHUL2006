@@ -163,18 +163,24 @@
   </tr>
 </table><!-- ==================== GITHUB STATISTICS ==================== --><h2 align="center">📊 GitHub Statistics</h2><p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=RRAHUL2006&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github"
-    height="180"
-    alt="GitHub Stats"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RRAHUL2006&theme=github_dark"
+    width="100%"
+    alt="GitHub Profile Summary"
+  />
+</p><p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RRAHUL2006&theme=github_dark"
+    width="49%"
+    alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=RRAHUL2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0"
-    height="180"
-    alt="Top Languages"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RRAHUL2006&theme=github_dark"
+    width="49%"
+    alt="Top Languages by Repository"
   />
 </p><!-- ==================== GITHUB STREAK ==================== --><h2 align="center">🔥 GitHub Streak</h2><p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=RRAHUL2006&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=F8BBD0"
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=RRAHUL2006&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=F8BBD0"
     width="75%"
     alt="GitHub Streak"
   />
