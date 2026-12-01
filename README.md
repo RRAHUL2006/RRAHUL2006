@@ -162,95 +162,61 @@
 
   </tr>
 </table><!-- ==================== GITHUB STATISTICS ==================== --><h2 align="center">📊 GitHub Statistics</h2><p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RRAHUL2006&theme=github_dark"
-    width="100%"
-    alt="GitHub Profile Summary"
-  />
+  <a href="https://github.com/RRAHUL2006">
+    <img
+      src="https://img.shields.io/badge/GitHub-View_Profile-EF93C4?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Profile"
+    />
+  </a>
+  <a href="https://github.com/RRAHUL2006?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/Repositories-Explore-FF69B4?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore Repositories"
+    />
+  </a>
+  <a href="https://github.com/RRAHUL2006?tab=stars">
+    <img
+      src="https://img.shields.io/badge/Stars-View_Stars-F8BBD0?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Stars"
+    />
+  </a>
 </p><p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RRAHUL2006&theme=github_dark"
-    width="49%"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RRAHUL2006&theme=github_dark"
-    width="49%"
-    alt="Top Languages by Repository"
-  />
+  <em>Visit my GitHub profile to see my repositories, contributions, and latest projects.</em>
 </p><!-- ==================== GITHUB STREAK ==================== --><h2 align="center">🔥 GitHub Streak</h2><p align="center">
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=RRAHUL2006&theme=dark&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=F8BBD0"
-    width="75%"
-    alt="GitHub Streak"
-  />
-</p><!-- ==================== ACTIVITY GRAPH ==================== --><h2 align="center">📈 Contribution Activity</h2><p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=RRAHUL2006&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Activity Graph"
-  />
-</p><!-- ==================== CONTRIBUTION SNAKE ==================== --><h2 align="center">🐍 Contribution Snake</h2><p align="center">
-  <img
-    src="https://raw.githubusercontent.com/RRAHUL2006/RRAHUL2006/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake Animation"
-    width="100%"
-  />
-</p><!--
-=========================================================
-GITHUB ACTION: CONTRIBUTION SNAKE
-
-Create this workflow file:
-
-.github/workflows/snake.yml
-
-=========================================================
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: RRAHUL2006
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=EF93C4&color_dots=0D1117,3B1D32,8A3D70,F8BBD0,FF69B4
-
-      - name: Deploy Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-=========================================================
-IMPORTANT:
-- Enable GitHub Actions in your profile repository.
-- Allow Actions to write repository contents.
-- The workflow generates the output branch.
-- The snake image appears after the first successful run.
-=========================================================
---><!-- ==================== ACHIEVEMENTS ==================== --><h2 align="center">🏆 Achievements</h2><p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=RRAHUL2006&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6"
-    width="100%"
-    alt="GitHub Trophies"
-  />
+  <a href="https://github.com/RRAHUL2006">
+    <img
+      src="https://img.shields.io/badge/View_GitHub_Contributions-FF69B4?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Contributions"
+    />
+  </a>
 </p><p align="center">
+  <em>My contribution history and activity are available on my GitHub profile.</em>
+</p><!-- ==================== ACTIVITY ==================== --><h2 align="center">📈 Contribution Activity</h2><p align="center">
+  <a href="https://github.com/RRAHUL2006?tab=overview&from=2026-01-01&to=2026-12-31">
+    <img
+      src="https://img.shields.io/badge/View_GitHub_Contribution_Activity-FF69B4?style=for-the-badge&logo=github&logoColor=white"
+      alt="View GitHub Contribution Activity"
+    />
+  </a>
+</p><p align="center">
+  View my contribution calendar and recent activity directly on GitHub.
+</p><!-- ==================== CONTRIBUTION SNAKE ==================== --><h2 align="center">🐍 Contribution Snake</h2><p align="center">
+  <a href="https://github.com/RRAHUL2006/RRAHUL2006/actions">
+    <img
+      src="https://img.shields.io/badge/Generate_Contribution_Snake-FF69B4?style=for-the-badge&logo=githubactions&logoColor=white"
+      alt="Generate Contribution Snake with GitHub Actions"
+    />
+  </a>
+</p><p align="center">
+  The snake animation will appear here after the GitHub Actions workflow
+  successfully generates the SVG and publishes it to the <code>output</code> branch.
+</p><!--
+To display the snake after generation, add this image back:
+<img src="https://raw.githubusercontent.com/RRAHUL2006/RRAHUL2006/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+Make sure .github/workflows/snake.yml exists, GitHub Actions has
+permission to write contents, and the workflow completes successfully.
+--><!-- ==================== ACHIEVEMENTS ==================== --><h2 align="center">🏆 Achievements</h2><p align="center">
   🥇 National Finalist – Smart India Hackathon<br/>
   🏆 6th Place – A2HackFest National Finals<br/>
   🏆 3rd Place – Protothon Finals<br/>
